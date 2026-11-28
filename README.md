@@ -87,12 +87,12 @@ sudo apt install libdrm-dev libpng-dev libtinyxml2-dev pkg-config cmake
 
 Here's a list of stuff I keep forgetting about:
 
-- vector games in lr-mame look like crap. To work-around this, I use mame standalone as the emulator. Unfortunately, that requires some special config handling. Off hand I don't remember how it hooks in (used AI to get it working - go figure) but look in emulators.cfg and run_mame.sh
+- vector games in lr-mame look like crap. Not using (using mame for ES) as of Q4 2026.
 - much more stuff TBD
 
 How to add a game to the "favorites"
 1. run ~/scripts/romscrape.sh <newgame.zip>
-2. copy new <game>...</game> section from ~/RetroPie/roms/arcade/gamelist*.xml to ~/IvarArcade/McAtariPie/opt/retropie/configs/all/emulationstation/gamelists/arcade/gamelist.xml (source path is dumb - TBD: fix)
+2. copy new <game>...</game> section from ~/RetroPie/roms/arcade/gamelist*.xml to ~/IvarArcade/McAtariPie/opt/retropie/configs/all/emulationstation/gamelists/arcade/gamelist.xml (source path is dumb, whatev)
 3. add <favorite>true</favorite> to new <game>
 4. make install (to rsync gamelist.xml)
 5. copy new media from ~/RetroPie/roms/arcade/media/... to /media/danc/ExtremeSSD/McAtariPie/home/danc/RetroPie/roms/arcade/media/...
