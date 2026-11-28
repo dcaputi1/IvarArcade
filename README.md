@@ -97,8 +97,7 @@ How to add a game to the "favorites"
 4. make install (to rsync gamelist.xml)
 5. copy new media from ~/RetroPie/roms/arcade/media/... to /media/danc/ExtremeSSD/McAtariPie/home/danc/RetroPie/roms/arcade/media/...
 6. run ~/IvarArcade/analyze_games/analyze_games to create shader file and optional Ultrastik joystick_map ini file
-7. a vector game will need runcommand menu option set to mame (default is lr-mame)
-8. map conroller buttons in ES and MAME GUI
+7. map conroller buttons in ES and MAME GUI
 
 How to use ultrastikcmd
 - to reset the stick (temporarily) to analog:
