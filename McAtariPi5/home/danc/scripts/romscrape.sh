@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 ROMDIR="$HOME/RetroPie/roms/arcade"
 PLATFORM="mame"
 SCRAPER="screenscraper"   # arcadedb for metadata; screenscraper for art
@@ -18,6 +19,9 @@ SCRAPE_FLAGS=(
 
 GEN_FLAGS=(
   --flags videos
+  --flags skipexistingscreenshots
+  --flags skipexistingmarquees
+  --flags skipexistingvideos
 )
 
 mkdir -p "$(dirname "$LIST")"
@@ -27,9 +31,18 @@ if (( $# == 0 )); then
   exit 2
 fi
 
+WORK_DIR="$(mktemp -d)"
+trap 'rm -rf -- "$WORK_DIR"' EXIT
+RUN_LIST="$WORK_DIR/roms.txt"
+printf '%s\n' "$@" > "$RUN_LIST"
+
 # Add ROMs to persistent include list
 for rom in "$@"; do
   [[ -e "$ROMDIR/$rom" ]] || { echo "ERROR: ROM not found: $ROMDIR/$rom"; exit 3; }
+done
+
+# Add ROMs to persistent include list
+for rom in "$@"; do
   echo "$rom" >> "$LIST"
 done
 
@@ -52,6 +65,24 @@ if [[ -f "$OUTDIR/gamelist.xml" ]]; then
   mv "$OUTDIR/gamelist.xml" "$OUTDIR/gamelist_$TIMESTAMP.xml"
   echo "==> Archived gamelist to: gamelist_$TIMESTAMP.xml"
 fi
+
+echo "==> Exporting raw gameplay screenshots for requested ROMs"
+Skyscraper -p "$PLATFORM" -s cache -i "$ROMDIR" \
+  -g "$WORK_DIR/gamelist" -o "$WORK_DIR/media" \
+  -a "$SCRIPT_DIR/romscrape-screenshot-artwork.xml" \
+  --includefrom "$RUN_LIST"
+
+mkdir -p "$OUTDIR/media/screenshots"
+for rom in "$@"; do
+  filename="${rom##*/}"
+  filename="${filename%.*}"
+  screenshot="$WORK_DIR/media/screenshots/$filename.png"
+  [[ -f "$screenshot" ]] || {
+    echo "ERROR: Skyscraper did not generate a screenshot for $rom" >&2
+    exit 4
+  }
+  cp -f -- "$screenshot" "$OUTDIR/media/screenshots/$filename.png"
+done
 
 # echo
 # echo "==> Marquee resolutions in: $MARQ_DIR"
