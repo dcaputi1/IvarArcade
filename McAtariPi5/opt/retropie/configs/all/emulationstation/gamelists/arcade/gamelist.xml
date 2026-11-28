@@ -92,7 +92,6 @@
 		<desc>Missile Command is a one or two-player game depicting the outbreak of a nuclear war. Players must defend six cities from waves of incoming nuclear missiles by launching their own anti-ballistic missiles (ABMs) from one of three missile batteries. 
 
 The game is played by moving a cross-hair across the sky and pressing one of three buttons to launch an ABM from the corresponding battery (either Alpha Base, Delta Base or Omega Base). Upon reaching the cross-hair the player's ABM explodes, creating a fireball that lasts for several seconds and destroys any enemy missiles that enter it. Each battery is initially armed with ten anti-ballistic missiles and becomes useless when either all of its missiles have been fired or it's been destroyed by enemy missiles. 
-
 </desc>
 		<image>./media/screenshots/missile.png</image>
 		<video>./media/videos/missile.mp4</video>
@@ -264,15 +263,35 @@ The game uses a two-joystick control scheme; the left joystick controls the on-s
 		<playcount>2</playcount>
 		<lastplayed>20240422T030403</lastplayed>
 	</game>
-	<game>
-		<path>./spacduel.zip</path>
+    <game>
+        <path>./sonic.zip</path>
+        <name>Segasonic The Hedgehog</name>
+		<favorite>true</favorite>
+        <thumbnail/>
+        <image>./media/screenshots/sonic.png</image>
+        <marquee>./media/marquees/sonic.png</marquee>
+        <video>./media/videos/sonic.mp4</video>
+        <rating>0.9</rating>
+        <desc>Segasonic The Hedgehog is a scrolling, isometric racing game for one to three players featuring Sega&apos;s legendary mascot, &apos;Sonic the Hedgehog&apos;. Sonic&apos;s nemesis, &apos;Dr. Robotnik&apos;, is once again intent on World domination and is preparing to launch his latest attack from his new island base, Eggman Island.
+
+When &apos;Sonic&apos;, &apos;Ray&apos;, and &apos;Mighty&apos; drop in to thwart his plans, Robotnik catches them with one of his devious machines. After finding themselves imprisoned in a tower, the trio break free onto the island, and proceed to make their escape and try to defeat Robotnik and his evil plans.
+
+Sega Sonic&apos;s gameplay retains elements of the original console games, such as Sonic&apos;s ability to jump on the heads of enemies to kill them. The golden rings that Sonic collects are also included. Each level is littered with Dr Robotnik&apos;s devious traps; with lava flows, collapsible platforms, locked gates etc. all serving to hamper Sonic&apos;s progress.</desc>
+        <releasedate>19920101T000000</releasedate>
+        <developer>SEGA</developer>
+        <publisher>SEGA</publisher>
+        <genre>Platform, Platform / Run &amp; Jump Scrolling</genre>
+        <players>3</players>
+    </game>
+    <game>
+	    <path>./spacduel.zip</path>
 		<name>Space Duel</name>
 		<favorite>true</favorite>
 		<desc>Space Duel is a 1- or 2-player game with a color X-Y video display. This display, with its 3-color guns and higher voltage, has the same technology that was used in previous Atari black-and-white X-Y displays. However, the screen now displays dazzling color and unique visual effects in a spectacular multi-dimensional video display.
 
 Space Duel offers players a choice of 4 different game versions. One player can control a fighter or a space station. Two players, playing at the same time, can control fighters or a space station. The game offers players 12 different targets (7 split when hit), and 18 different waves. At the beginning of each wave, objects enter from the screen edge. The player(s) then tries to shoot and destroy the objects. The wave ends when all the objects are destroyed.
 
-</desc>
+        </desc>
 		<image>./media/screenshots/spacduel.png</image>
 		<video>./media/videos/spacduel.mp4</video>
 		<marquee>./media/marquees/spacduel.png</marquee>
@@ -284,7 +303,7 @@ Space Duel offers players a choice of 4 different game versions. One player can 
 		<players>2</players>
 		<playcount>2</playcount>
 		<lastplayed>20240422T030452</lastplayed>
-	</game>
+    </game>
 	<game>
 		<path>./sprint1.zip</path>
 		<name>Sprint 1</name>
@@ -302,14 +321,13 @@ Space Duel offers players a choice of 4 different game versions. One player can 
 		<lastplayed>20240427T034234</lastplayed>
 	</game>
 	<game>
-		<path>/home/danc/RetroPie/roms/arcade/stargate.zip</path>
+		<path>./stargate.zip</path>
 		<name>Stargate</name>
 		<favorite>true</favorite>
 		<thumbnail/>
-		<image>/home/danc/RetroPie/roms/arcade/media/screenshots/stargate.png</image>
-		<marquee>/home/danc/RetroPie/roms/arcade/media/marquees/stargate.png</marquee>
-		<texture/>
-		<video>/home/danc/RetroPie/roms/arcade/media/videos/stargate.mp4</video>
+		<image>./media/screenshots/stargate.png</image>
+		<marquee>./media/marquees/stargate.png</marquee>
+		<video>./media/videos/stargate.mp4</video>
 		<rating>0.9</rating>
 		<desc>Stargate, also known as &apos;Defender II&apos;, will transport you to a whole new dimension in video games! Not only will the skills you learned with &quot;Defender&quot; be challenged and refined, but new strategies must come into play if you are to be victorious in rescuing the humanoids from the clutches of the aliens and in entering the Stargate! Your ability to react quickly and with on-target precision will be tested against the evil Yllabian Space Guppies, Dynamos, Space Hums, Firebombers and their Fireballs, Phreds, Big Reds and Munchies! If you succeed in maneuvering your ship into the Stargate, you&apos;ll be instantly trans-located to that part of the planet where the humanoids are being abducted! To open up spectacular scoring possibilities, rescue four Humanoids, re-enter Stargate and you&apos;ll warp 3 waves ahead in space and time, setting off dazzling special effects and racking up high points!
 
