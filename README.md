@@ -91,13 +91,14 @@ Here's a list of stuff I keep forgetting about:
 - much more stuff TBD
 
 How to add a game to the "favorites"
-1. Put the ROM ZIP in `~/RetroPie/roms/arcade/` first; the game does not need to be launched. Then run `~/scripts/romscrape.sh <newgame.zip>`. Skyscraper retrieves the screenshot from ScreenScraper and caches it locally; for ROMs named on this command, the script exports that screenshot without a box-art composite. Existing screenshots, marquees, and videos for other ROMs are preserved.
+1. Put the ROM ZIP in `~/RetroPie/roms/arcade/` first; the game does not need to be launched. If the script or its artwork config changed, deploy those changes with `make install` before running `~/scripts/romscrape.sh <newgame.zip>`. Skyscraper retrieves media from ScreenScraper and caches it locally; generated screenshots are raw gameplay images, not box-art composites. Existing screenshots, marquees, and videos are preserved. To intentionally replace screenshots for named ROMs with raw cached screenshots, use `~/scripts/romscrape.sh --replace-screenshots <game.zip> [...]`.
 2. Copy the new `<game>...</game>` section from the generated `~/RetroPie/roms/arcade/gamelist_*.xml` into `~/IvarArcade/McAtariPi5/opt/retropie/configs/all/emulationstation/gamelists/arcade/gamelist.xml`.
 3. Add `<favorite>true</favorite>` to the new `<game>` entry.
-4. Run `make install` to sync the updated gamelist to the Pi.
-5. Copy the new media from `~/RetroPie/roms/arcade/media/...` to `/media/danc/ExtremeSSD/McAtariPi5/home/danc/RetroPie/roms/arcade/media/...`.
-6. run ~/IvarArcade/analyze_games/analyze_games to create shader file and optional Ultrastik joystick_map ini file
-7. optionally, map controller buttons in the MAME in-game menu and (manually?) merge the new cfg button mappings to all controller maps (allctrlrs.cfg, dcpanel1.cfg, etc...)
+4. Optional update mame_ctrlr_map.txt and custom-XXX.cfg files
+5. Run `make install` to sync the updated gamelist to the Pi.
+6. Copy the new media from `~/RetroPie/roms/arcade/media/...` to `/media/danc/ExtremeSSD/McAtariPi5/home/danc/RetroPie/roms/arcade/media/...`.
+7. run ~/IvarArcade/analyze_games/analyze_games to create shader file and optional Ultrastik joystick_map ini file
+8. map controller buttons in the MAME in-game menu and (manually?) merge the new cfg button mappings to all controller maps (allctrlrs.cfg, dcpanel1.cfg, etc...)
 
 How to use ultrastikcmd
 - to reset the stick (temporarily) to analog:

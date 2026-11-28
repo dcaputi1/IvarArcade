@@ -27,3 +27,4 @@ spyhunt=mkwheel
 crusnusa=mkwheel
 outrun=mkwheel
 polepos=mkwheel
+sonic=atarifs
