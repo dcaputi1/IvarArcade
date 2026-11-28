@@ -8,7 +8,7 @@
 		<image>./media/screenshots/breakout.png</image>
 		<video>./media/videos/breakout.mp4</video>
 		<developer>Atari</developer>
-		<genre>Ball & Paddle</genre>
+		<genre>Ball &amp; Paddle</genre>
 		<releasedate>19760101T000000</releasedate>
 		<marquee>./media/marquees/breakout.png</marquee>
 		<players>2</players>
@@ -266,7 +266,7 @@ The game uses a two-joystick control scheme; the left joystick controls the on-s
     <game>
         <path>./sonic.zip</path>
         <name>Segasonic The Hedgehog</name>
-		<favorite>true</favorite>
+        <favorite>true</favorite>
         <thumbnail/>
         <image>./media/screenshots/sonic.png</image>
         <marquee>./media/marquees/sonic.png</marquee>
