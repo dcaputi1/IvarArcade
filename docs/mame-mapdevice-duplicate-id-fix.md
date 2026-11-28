@@ -211,7 +211,7 @@ sudo env IVAR_MAME_PROFILE=arcade ~/RetroPie-Setup/retropie_setup.sh
 # Navigate: Manage packages → Manage experimental packages → mame → Install from source
 ```
 
-If `IVAR_MAME_PROFILE` is unset, the script defaults to `arcade`.
+If `IVAR_MAME_PROFILE` is unset, the script defaults to `full`.
 
 The setup script runs four steps in order: **sources → build → install → configure**.
 
