@@ -91,14 +91,16 @@ Here's a list of stuff I keep forgetting about:
 - much more stuff TBD
 
 How to add a game to the "favorites"
-1. Put the ROM ZIP in `~/RetroPie/roms/arcade/` first; the game does not need to be launched. If the script or its artwork config changed, deploy those changes with `make install` before running `~/scripts/romscrape.sh <newgame.zip>`. Skyscraper retrieves media from ScreenScraper and caches it locally; generated screenshots are raw gameplay images, not box-art composites. Existing screenshots, marquees, and videos are preserved. To intentionally replace screenshots for named ROMs with raw cached screenshots, use `~/scripts/romscrape.sh --replace-screenshots <game.zip> [...]`.
+1. run ~/scripts/romscrape.sh <newgame.zip>
+to replace screenshots for named ROMs with raw cached screenshots, use `~/scripts/romscrape.sh --replace-screenshots <game.zip> [...]`.
 2. Copy the new `<game>...</game>` section from the generated `~/RetroPie/roms/arcade/gamelist_*.xml` into `~/IvarArcade/McAtariPi5/opt/retropie/configs/all/emulationstation/gamelists/arcade/gamelist.xml`.
 3. Add `<favorite>true</favorite>` to the new `<game>` entry.
 4. Optional update mame_ctrlr_map.txt and custom-XXX.cfg files
 5. Run `make install` to sync the updated gamelist to the Pi.
 6. Copy the new media from `~/RetroPie/roms/arcade/media/...` to `/media/danc/ExtremeSSD/McAtariPi5/home/danc/RetroPie/roms/arcade/media/...`.
-7. run ~/IvarArcade/analyze_games/analyze_games to create shader file and optional Ultrastik joystick_map ini file
-8. map controller buttons in the MAME in-game menu and (manually?) merge the new cfg button mappings to all controller maps (allctrlrs.cfg, dcpanel1.cfg, etc...)
+7. run ~/IvarArcade/analyze_games/analyze_games to create shader file and optional Ultrastik joystick_map ini file (TBD - needed?)
+8. test ~/scripts/run_mame.sh <game>. If 'unknown system' you need to add it to arcade.flt and rebuild mamearcade. WARNING: re-installing mame steps on the config. Use meld to repair /opt/retropie... from ~/IvarArcade/McAtariPi5/opt/retropie.
+9. map controller buttons in the MAME in-game menu and (manually?) merge the new cfg button mappings to all controller maps (allctrlrs.cfg, dcpanel1.cfg, etc...) TBD - try pic_frontend/Advanced/Update CTRLR from Auto CFG
 
 How to use ultrastikcmd
 - to reset the stick (temporarily) to analog:
